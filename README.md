@@ -59,7 +59,7 @@ Lecture slot:
 20) Data visualization: Honest vs. dishonest, useful vs. obfuscating (homework assignment session20)
 21) Data visualization continued, homework Q&A
 22) Homework recap session18, Q&A, intro to HPC (homework session20 due by 7:59 am; homework assignment session22)
-23) Outlook: Machine learning, homework Q&A
+23) Outlook: AI, project Q&A
 24) Homework recap session20, putting it together: Small project finalization and submission (homework session22 due by 7:59 am; small projects due by 23:59)
 25) Outlook: Vibe coding and agentic coding, preparation for mock exam
 26) Mock exam
